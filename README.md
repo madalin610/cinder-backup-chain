@@ -16,7 +16,7 @@ This Python script automates the process of managing backups for OpenStack volum
 7. [Error Handling](#error-handling)
 8. [Customization](#customization)
 9. [Developer Notes](#developer-notes)
-10. [License](#license)
+
 
 ---
 
@@ -157,6 +157,3 @@ If you need to add functionality (e.g., email notifications or advanced monitori
 
 ---
 
-## License
-
-This script is licensed under the MIT License. Feel free to modify and distribute it as needed.
